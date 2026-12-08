@@ -2,7 +2,7 @@
 
 **`Desenvolvedor FullStack`**
 
-Olá! Me chamo Pedro Luís, tenho 20 anos e sou da cidade do Rio de Janeiro. Possuo ensino médio técnico na FAETEC, com o curso em Programação de Jogos Digitais. Atualmente curso Engenharia Eletrônica e de Computação na UFRJ.
+Olá! Me chamo Pedro Luís, tenho 20 anos e sou da cidade do Rio de Janeiro. Possuo ensino médio técnico na FAETEC, com o curso em Programação de Jogos Digitais, e atualmente curso Engenharia Eletrônica e de Computação na UFRJ.
 
 ### 🤖 Linguagens e Tecnologias
 
